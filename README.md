@@ -12,14 +12,14 @@ Business plan for **Oblivion**, a pay-per-hour gaming center in North Macedonia 
 | `project_scope.md` | The project scope: what the plan needs to include |
 
 To view the website, open `docs/index.html` in any web browser (double-click it), or visit it online:
-https://fill098.github.io/the-gaming-lab/
+https://fill098.github.io/Oblivion/
 
 ## How to download these files to a different PC
 
 ### Option 1: Download as a ZIP (easiest, no programs needed)
 
 1. On the other PC, open the repository page on GitHub:
-   `https://github.com/fill098/the-gaming-lab`
+   `https://github.com/fill098/Oblivion`
 2. If the repository is private, sign in to your GitHub account first.
 3. Click the green **Code** button.
 4. Click **Download ZIP**.
@@ -32,11 +32,11 @@ https://fill098.github.io/the-gaming-lab/
 2. Open a terminal (on Windows: right-click the Desktop, then **Open in Terminal**).
 3. Run:
    ```
-   git clone https://github.com/fill098/the-gaming-lab.git
+   git clone https://github.com/fill098/Oblivion.git
    ```
-4. A folder called `the-gaming-lab` appears with all the files. If the repository is private, a window asks you to sign in to GitHub.
+4. A folder called `Oblivion` appears with all the files. If the repository is private, a window asks you to sign in to GitHub.
 
-**Getting the latest changes later.** If you change files on one PC and upload them, get those changes on the other PC by running this inside the `the-gaming-lab` folder:
+**Getting the latest changes later.** If you change files on one PC and upload them, get those changes on the other PC by running this inside the `Oblivion` folder:
 ```
 git pull
 ```
