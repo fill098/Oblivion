@@ -1,13 +1,13 @@
-# The Gaming Lab — Business Plan
+# Oblivion — Business Plan
 
-Business plan for **The Gaming Lab**, a pay-per-hour gaming center in North Macedonia that brings the community together. It was written for a government self-employment grant of €20,000 for two young co-founders.
+Business plan for **Oblivion**, a pay-per-hour gaming center in North Macedonia that brings the community together. It was written for a government self-employment grant of €20,000 for two young co-founders.
 
 ## What's in this folder
 
 | File | What it is |
 |---|---|
-| `The_Gaming_Lab_Business_Plan.pdf` | Full business plan in English (19 pages) |
-| `The_Gaming_Lab_Бизнис_план_MK.pdf` | Full business plan in Macedonian (20 pages) |
+| `Oblivion_Business_Plan.pdf` | Full business plan in English (19 pages) |
+| `Oblivion_Бизнис_план_MK.pdf` | Full business plan in Macedonian (20 pages) |
 | `docs/index.html` | One-page website with the key points of the plan (published with GitHub Pages) |
 | `project_scope.md` | The project scope: what the plan needs to include |
 

@@ -1,4 +1,4 @@
-# AI-Powered Business Plan for The Gaming Lab
+# AI-Powered Business Plan for Oblivion
 
 # Problem
  I am applying for a government-sponsored grant for unemployed young people. The grant will be around 20,000 euros, and this will need to be shown in the business plan.
