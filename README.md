@@ -8,10 +8,11 @@ Business plan for **The Gaming Lab**, a pay-per-hour gaming center in North Mace
 |---|---|
 | `The_Gaming_Lab_Business_Plan.pdf` | Full business plan in English (19 pages) |
 | `The_Gaming_Lab_Бизнис_план_MK.pdf` | Full business plan in Macedonian (20 pages) |
-| `website/index.html` | One-page website with the key points of the plan |
+| `docs/index.html` | One-page website with the key points of the plan (published with GitHub Pages) |
 | `project_scope.md` | The project scope: what the plan needs to include |
 
-To view the website, open `website/index.html` in any web browser (double-click it).
+To view the website, open `docs/index.html` in any web browser (double-click it), or visit it online:
+https://fill098.github.io/the-gaming-lab/
 
 ## How to download these files to a different PC
 
